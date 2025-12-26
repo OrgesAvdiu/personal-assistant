@@ -1,0 +1,44 @@
+# Root .gitignore for Personal Assistant
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.sqlite3
+.env
+.env.*
+.env.local
+.env.development
+.env.production
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Django static/media (if collected locally)
+staticfiles/
+media/
+
+# Node / Vite / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+
+# VS Code
+.vscode/
+
+# Logs & cache
+*.log
+.cache/
+coverage/
+pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db

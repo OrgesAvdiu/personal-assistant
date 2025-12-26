@@ -1,0 +1,146 @@
+Personal Information
+
+Name: Orges Avdiu
+Nationality: Kosovar
+Date of Birth: 15/03/2004
+Gender: Male
+
+Phone: (+383) 45814369
+Email: orgesiav@gmail.com
+
+Location: Lakrishte, Rruga Bill Clinton, 10000 Prishtina, Kosovo
+
+About Me
+
+I am a Computer Science and Engineering student with a strong passion for technology and software development. I am highly motivated by problem-solving and continuously expanding my skills. I am eager to pursue opportunities in software development and contribute to technological innovation.
+
+Work Experience
+AI Developer
+
+Company: Borek Solutions
+Location: Prishtina, Kosovo
+Status: Current
+
+Working as an AI Developer using Python and Django to build and integrate AI-driven systems
+
+Developing and deploying AI/ML models for intelligent automation and data-driven solutions
+
+Integrating AI models into backend systems and RESTful APIs
+
+Collaborating with teams to improve system performance, scalability, and reliability
+
+Working with data pipelines, model evaluation, and optimization techniques
+
+General Tech Engineer & Programming Instructor
+
+Company: Digital School
+Location: Prishtina, Kosovo
+Period: 01/04/2025 – Current
+
+Delivering programming lessons to students of varying skill levels
+
+Teaching Python, AI/ML, HTML, CSS, JavaScript, PHP, MySQL, and WordPress
+
+Managing classrooms and explaining complex programming concepts
+
+Assisting students with debugging and problem-solving
+
+Education and Training
+Computer Science and Engineering
+
+University: University for Business and Technology (UBT)
+Location: Prishtina, Kosovo
+Period: 01/10/2022 – Current
+
+Relevant subjects include Algorithms & Data Structures, Web Development, Software Engineering, OOP, Human-Computer Interaction, and Design and Analysis of Algorithms.
+
+Java Programming Course
+
+Institution: Cacttus Education
+Period: 04/01/2023 – 04/03/2023
+
+Completed Java Fundamentals
+
+Achieved high assessment scores
+
+Gained hands-on experience with modern learning systems
+
+Front-End Development Course
+
+Institution: Cacttus Education
+Period: 01/03/2022 – 01/06/2022
+
+Gained proficiency in HTML, CSS, and JavaScript
+
+Completed weekly assignments and a final project
+
+React.js Course
+
+Platform: Udemy
+Period: 01/06/2025 – 01/09/2025
+
+Covered React fundamentals, Hooks, Redux, React Router, and Next.js
+
+Completed quizzes, exercises, and projects
+
+English Language Proficiency
+
+Institution: Oxford Studio
+Period: 01/09/2012 – 01/06/2021
+
+Completed English levels from A1 to C2
+
+Language Skills
+
+Albanian: Native
+
+English: C2 (Listening, Reading, Writing, Speaking)
+
+German: A2 (Listening, Reading, Writing, Speaking)
+
+Technical Skills
+
+Python, Java, C#, Spring Boot, Spring Security, .NET, FastAPI, JavaScript, React, TypeScript, HTML, CSS, PHP, C++, OOP, SQL, MySQL, PostgreSQL, MongoDB, REST APIs, Git, GitHub, Agile (Scrum), Next.js, Express.js, Postman, JSON
+
+Projects & Volunteering
+AI Document Intelligence System (Current)
+
+Built using Python, FastAPI, local LLMs (Ollama), embeddings, and vector search
+
+Implemented semantic search and question answering
+
+GitHub: https://github.com/OrgesAvdiu/AI-Document-System.git
+
+Cinema App (Spring Boot)
+
+Java Spring Boot, React, MySQL
+GitHub: https://github.com/OrgesAvdiu/cinema-app-project
+
+Cinema App (.NET)
+
+.NET, React, MSSQL
+GitHub: https://github.com/OrgesAvdiu/Cinema-app
+
+Food Ordering App
+
+Java Spring Boot, React, MySQL
+GitHub: https://github.com/loresagaashi/ordering-app
+
+LMS & SMIS System
+
+Java Spring Boot, React, MongoDB, PostgreSQL
+GitHub: https://github.com/loresagaashi/learning-management-system.git
+
+Sports E-Commerce Platform
+
+HTML, CSS, JavaScript, PHP
+GitHub: https://github.com/OrgesAvdiu/sports-shop
+
+Unity 2D Platformer Game
+
+Unity, C#, 2D Physics
+GitHub: https://github.com/OrgesAvdiu/MyFirstGame.git
+
+Communication & Interpersonal Skills
+
+Strong communication and collaboration skills developed through debate clubs, career orientation groups, classroom teaching, and teamwork. Experienced in explaining complex technical concepts clearly and effectively.
